@@ -1,0 +1,6 @@
+{
+  "name": "Eloy Conecta",
+  "description": "Aplicativo web progressivo (PWA) demonstrativo da Escola Parceira. Portal acadêmico offline-first com persistência local em IndexedDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

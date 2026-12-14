@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="eloy-bg-mask" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F294A" />
+      <stop offset="100%" stop-color="#1769AA" />
+    </linearGradient>
+    <linearGradient id="eloy-accent-mask" x1="160" y1="160" x2="352" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#D7EAFB" />
+    </linearGradient>
+  </defs>
+  <!-- Full bleed background for maskable safe-zone compliance -->
+  <rect width="512" height="512" fill="url(#eloy-bg-mask)" />
+  <g transform="translate(82 82) scale(0.68)">
+    <path d="M124 196C124 182.745 134.745 172 148 172H214C234.987 172 252 189.013 252 210V348C252 334.745 241.255 324 228 324H148C134.745 324 124 313.255 124 300V196Z" fill="url(#eloy-accent-mask)" />
+    <path d="M388 196C388 182.745 377.255 172 364 172H298C277.013 172 260 189.013 260 210V348C260 334.745 270.745 324 284 324H364C377.255 324 388 313.255 388 300V196Z" fill="url(#eloy-accent-mask)" fill-opacity="0.92" />
+    <path d="M154 214H220M154 246H220M154 278H202" stroke="#1769AA" stroke-width="11" stroke-linecap="round" />
+    <path d="M292 214H358M292 246H358M310 278H358" stroke="#1769AA" stroke-width="11" stroke-linecap="round" />
+    <path d="M168 136C212 96 300 96 344 136" stroke="#7CC0FF" stroke-width="12" stroke-linecap="round" />
+    <circle cx="164" cy="140" r="16" fill="#FFFFFF" stroke="#1769AA" stroke-width="6" />
+    <circle cx="256" cy="108" r="20" fill="#7CC0FF" stroke="#0F294A" stroke-width="6" />
+    <circle cx="348" cy="140" r="16" fill="#FFFFFF" stroke="#1769AA" stroke-width="6" />
+    <path d="M172 372H340" stroke="#7CC0FF" stroke-width="12" stroke-linecap="round" />
+  </g>
+</svg>
